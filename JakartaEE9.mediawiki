@@ -1,0 +1,11 @@
+== Jakarta EE 9 Release Status Information ==
+
+=== Project Links ===
+
+==== Spreadsheets ====
+* [https://docs.google.com/spreadsheets/d/1EN5UEzxFV1Buk7yqdQAweaynWJ3UNn2BjN7blXn9vh4/edit#gid=0 Jakarta EE 9 Project Spreadsheet]
+* [https://docs.google.com/spreadsheets/d/1cCGLYsCVz9pkUnMCdwaiLraepcxuemMbmUymgdMKUQY/edit?usp=sharing XML Schemas]
+* [https://docs.google.com/spreadsheets/d/1g8jYG0JixO3wzZkpeyU1LMIQRhbnZ76kGtdMFE8mieE/edit#gid=0 Jakarta EE 9 Module Name Analysis]
+=== ===
+=== ===
+=== ===
