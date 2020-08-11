@@ -28,5 +28,5 @@
 * [https://download.eclipse.org/jakartaee/ Signed TCKs Root]
 
 == Staging Repositories ==
-* [Repos:https://jakarta.oss.sonatype.org/content/repositories/staging/jakarta/ Staging]
-* [https://jakarta.oss.sonatype.org/content/repositories/snapshots/ Snapshots]
+* [https://jakarta.oss.sonatype.org/content/repositories/staging/jakarta/ Staging Root]
+* [https://jakarta.oss.sonatype.org/content/repositories/snapshots/ Snapshots Root]
