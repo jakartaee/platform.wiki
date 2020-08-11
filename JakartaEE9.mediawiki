@@ -1,8 +1,12 @@
 == Jakarta EE 9 Release Status Information ==
 
 === Project Links ===
-* [https://jakarta.ee/specifications/platform/9/ EE9 Platform]
-* [https://jakarta.ee/specifications/webprofile/9/ EE9 Web Profile]
+* [https://eclipse-ee4j.github.io/jakartaee-platform/jakartaee9/JakartaEE9 JakartaEE9 GitHub.io Page] 
+* [https://jakarta.ee/specifications/platform/9/ EE9 Platform Specification Page]
+* [https://jakarta.ee/specifications/webprofile/9/ EE9 Web Profile Page]
+* [https://github.com/jakartaee/specifications Specifications GitHub]
+* [https://jakarta.ee/xml/ns/jakartaee/ Published XML Schemas]
+
 
 ==== Spreadsheets ====
 * [https://docs.google.com/spreadsheets/d/1EN5UEzxFV1Buk7yqdQAweaynWJ3UNn2BjN7blXn9vh4/edit#gid=0 Jakarta EE 9 Project Spreadsheet]
@@ -11,7 +15,8 @@
 * [https://docs.google.com/spreadsheets/d/1uYyX43aNIQgZfjuSeBjr4LGCEH4sBilHqKGSOWrcEuc/edit#gid=1810653774 Tooling]
 
 === How Tos ===
-* []
+* [https://docs.google.com/document/d/1d11yHn-SgvhfVCxV0_bQekeC-OfddEqhTCIFrIFSfas/edit EE 9 Spec Review Checklist]
+* [https://github.com/jakartaee/specification-committee/blob/master/spec_review_checklist.md PR Review Checklist]
 * [https://eclipse-ee4j.github.io/jakartaee-platform/publish-xml-schemas How to publish schemas]
 
 === TCKs ===
