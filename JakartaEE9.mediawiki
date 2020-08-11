@@ -1,4 +1,5 @@
 == Project Links ==
+* [https://github.com/orgs/eclipse-ee4j/projects/17 EE9 Project Board]
 * [https://eclipse-ee4j.github.io/jakartaee-platform/jakartaee9/JakartaEE9 JakartaEE9 GitHub.io Page] 
 * [https://jakarta.ee/specifications/platform/9/ EE9 Platform Specification Page]
 * [https://jakarta.ee/specifications/webprofile/9/ EE9 Web Profile Page]
