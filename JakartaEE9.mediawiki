@@ -1,31 +1,31 @@
-== Jakarta EE 9 Release Status Information ==
-
-=== Project Links ===
+== Project Links ==
 * [https://eclipse-ee4j.github.io/jakartaee-platform/jakartaee9/JakartaEE9 JakartaEE9 GitHub.io Page] 
 * [https://jakarta.ee/specifications/platform/9/ EE9 Platform Specification Page]
 * [https://jakarta.ee/specifications/webprofile/9/ EE9 Web Profile Page]
 * [https://github.com/jakartaee/specifications Specifications GitHub]
+* [https://github.com/eclipse-ee4j/jakartaee-api Platform API GitHub]
 * [https://jakarta.ee/xml/ns/jakartaee/ Published XML Schemas]
+* [https://docs.google.com/document/d/1KaSQBfiyJc2whfQdeuQ1Y7mXnnUnnCuiE-nAqUq5Foo/edit Release Review Assignments]
 
 
-==== Spreadsheets ====
+=== Spreadsheets ===
 * [https://docs.google.com/spreadsheets/d/1EN5UEzxFV1Buk7yqdQAweaynWJ3UNn2BjN7blXn9vh4/edit#gid=0 Jakarta EE 9 Project Spreadsheet]
 * [https://docs.google.com/spreadsheets/d/1cCGLYsCVz9pkUnMCdwaiLraepcxuemMbmUymgdMKUQY/edit?usp=sharing XML Schemas]
 * [https://docs.google.com/spreadsheets/d/1g8jYG0JixO3wzZkpeyU1LMIQRhbnZ76kGtdMFE8mieE/edit#gid=0 Jakarta EE 9 Module Name Analysis]
 * [https://docs.google.com/spreadsheets/d/1uYyX43aNIQgZfjuSeBjr4LGCEH4sBilHqKGSOWrcEuc/edit#gid=1810653774 Tooling]
 
-=== How Tos ===
+== How Tos ==
 * [https://docs.google.com/document/d/1d11yHn-SgvhfVCxV0_bQekeC-OfddEqhTCIFrIFSfas/edit EE 9 Spec Review Checklist]
 * [https://github.com/jakartaee/specification-committee/blob/master/spec_review_checklist.md PR Review Checklist]
 * [https://eclipse-ee4j.github.io/jakartaee-platform/publish-xml-schemas How to publish schemas]
 
-=== TCKs ===
+== TCKs ==
 * [https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-build-900/ Platform TCK Run]
 
-=== Downloads ===
+== Downloads ==
 * [https://download.eclipse.org/ee4j/ Projects Root]
 * [https://download.eclipse.org/jakartaee/ Signed TCKs Root]
 
-=== Staging Repositories ===
+== Staging Repositories ==
 * [Repos:https://jakarta.oss.sonatype.org/content/repositories/staging/jakarta/ Staging]
 * [https://jakarta.oss.sonatype.org/content/repositories/snapshots/ Snapshots]
