@@ -4,6 +4,7 @@
 * [https://jakarta.ee/specifications/platform/9/ EE9 Platform Specification Page]
 * [https://jakarta.ee/specifications/webprofile/9/ EE9 Web Profile Page]
 * [https://github.com/jakartaee/specifications Specifications GitHub]
+** [https://github.com/jakartaee/specifications/pulls Open Specification PRs]
 * [https://github.com/eclipse-ee4j/jakartaee-api Platform API GitHub]
 * [https://jakarta.ee/xml/ns/jakartaee/ Published XML Schemas]
 * [https://docs.google.com/document/d/1KaSQBfiyJc2whfQdeuQ1Y7mXnnUnnCuiE-nAqUq5Foo/edit Release Review Assignments]
