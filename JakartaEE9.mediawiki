@@ -29,7 +29,7 @@
 * [https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-build-900 Platform TCK Standalone build/run - Platform TCK Build]
 * [https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-900 Full Platform TCK Run]
 * [https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900 Web Profile TCK run]
-* [https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-build-run-900 Platform TCK Standalone build/run]
+* [https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-certification Platform TCK Standalone build/run]
 
 == Downloads ==
 * [https://download.eclipse.org/ee4j/ Projects Root]
