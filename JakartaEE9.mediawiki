@@ -22,13 +22,8 @@
 * [https://eclipse-ee4j.github.io/jakartaee-platform/publish-xml-schemas How to publish schemas]
 
 == TCKs ==
-* [https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-build-900/ Platform TCK Build]
-* [https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-900/ Full Platform TCK Run]
+* [https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-build-900/ Full Platform TCK Build]
 * [https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/ Web Platform TCK Run]
-* [https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900/ Web Platform TCK Run]
-* [https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-build-900 Platform TCK Standalone build/run - Platform TCK Build]
-* [https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-900 Full Platform TCK Run]
-* [https://ci.eclipse.org/jakartaee-tck/job/eftl-jakartaeetck-run-web-900 Web Profile TCK run]
 * [https://ci.eclipse.org/jakartaee-tck/job/eftl-standalonetck-certification Platform TCK Standalone build/run]
 
 == Downloads ==
