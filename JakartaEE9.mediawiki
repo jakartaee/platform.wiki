@@ -15,6 +15,7 @@
 * [https://docs.google.com/spreadsheets/d/1cCGLYsCVz9pkUnMCdwaiLraepcxuemMbmUymgdMKUQY/edit?usp=sharing XML Schemas]
 * [https://docs.google.com/spreadsheets/d/1g8jYG0JixO3wzZkpeyU1LMIQRhbnZ76kGtdMFE8mieE/edit#gid=0 Jakarta EE 9 Module Name Analysis]
 * [https://docs.google.com/spreadsheets/d/1uYyX43aNIQgZfjuSeBjr4LGCEH4sBilHqKGSOWrcEuc/edit#gid=1810653774 Tooling]
+* [https://docs.google.com/spreadsheets/d/17kIjFbBOuGOv-rQvA3U_MUsNfXAyd8uzPn6h4752tok/edit#gid=301631068 Ballot Voting Summaries]
 
 == How Tos ==
 * [https://docs.google.com/document/d/1d11yHn-SgvhfVCxV0_bQekeC-OfddEqhTCIFrIFSfas/edit EE 9 Spec Review Checklist]
