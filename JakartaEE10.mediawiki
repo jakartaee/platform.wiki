@@ -1,0 +1,35 @@
+== Project Links ==
+* [https://github.com/eclipse-ee4j/jakartaee-platform/projects/5 EE10 Project Board]
+* [https://github.com/jakartaee/specifications/projects/1 EE10 Project Board Specification Committee]
+* [https://eclipse-ee4j.github.io/jakartaee-platform/jakartaee10/JakartaEE10 JakartaEE10 GitHub.io Page]
+* [https://github.com/eclipse-ee4j/jakartaee-platform/labels/EE10 EE10 Issues]
+* [https://jakarta.ee/specifications/platform/10/ EE10 Platform Specification Page]
+* [https://jakarta.ee/specifications/webprofile/10/ EE10 Web Profile Page]
+* [https://github.com/jakartaee/specifications Specifications GitHub]
+** [https://github.com/jakartaee/specifications/pulls Open Specification PRs]
+* [https://github.com/eclipse-ee4j/jakartaee-api Platform API GitHub]
+* [https://jakarta.ee/xml/ns/jakartaee/ Published XML Schemas]
+* [https://docs.google.com/document/d/1KaSQBfiyJc2whfQdeuQ1Y7mXnnUnnCuiE-nAqUq5Foo/edit Release Review Assignments]
+
+
+=== Spreadsheets ===
+* [https://docs.google.com/spreadsheets/d/1EN5UEzxFV1Buk7yqdQAweaynWJ3UNn2BjN7blXn9vh4/edit#gid=0 Jakarta EE 10 Project Spreadsheet]
+* [https://docs.google.com/spreadsheets/d/1cCGLYsCVz9pkUnMCdwaiLraepcxuemMbmUymgdMKUQY/edit?usp=sharing XML Schemas]
+* [https://docs.google.com/spreadsheets/d/1RkcbkrgOCbaUkOINBgpnGLbhHNAMEE0TZ4S5BXweVb4/edit#gid=1057385701 Ballot Voting Summaries]
+* [https://docs.google.com/spreadsheets/d/146JPntf-16sBLuSJDjuuTR8oosz-BfEE1x1TcP9Ode4/edit#gid=0 TCK Coordination]
+
+== How Tos ==
+* [https://github.com/jakartaee/specification-committee/blob/master/spec_review_checklist.md PR Review Checklist]
+* [https://eclipse-ee4j.github.io/jakartaee-platform/publish-xml-schemas How to publish schemas]
+
+== TCKs ==
+* TBD
+* [https://docs.google.com/spreadsheets/d/146JPntf-16sBLuSJDjuuTR8oosz-BfEE1x1TcP9Ode4/edit#gid=0 TCK Coordination]
+
+== Downloads ==
+* [https://download.eclipse.org/ee4j/ Projects Root]
+* [https://download.eclipse.org/jakartaee/ Signed TCKs Root]
+
+== Staging Repositories ==
+* [https://jakarta.oss.sonatype.org/content/repositories/staging/jakarta/ Staging Root]
+* [https://jakarta.oss.sonatype.org/content/repositories/snapshots/ Snapshots Root]
