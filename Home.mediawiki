@@ -1,5 +1,6 @@
 Welcome to the jakartaee-platform wiki!
 
 == Releases ==
-* [[JakartaEE8]]
+* [[JakartaEE10]]
 * [[JakartaEE9]]
+* [[JakartaEE8]]
