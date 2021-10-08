@@ -21,6 +21,7 @@
 == How Tos ==
 * [https://github.com/jakartaee/specification-committee/blob/master/spec_review_checklist.md PR Review Checklist]
 * [https://eclipse-ee4j.github.io/jakartaee-platform/publish-xml-schemas How to publish schemas]
+* [https://docs.google.com/forms/d/e/1FAIpQLScZ8rk-Cy6sxqULecPjNFW-3SXUJ2MXtH3hoVEYlvS6w_R79w/viewform?usp=sf_link Specification Project Status Form]
 
 == TCKs ==
 * TBD
