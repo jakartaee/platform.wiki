@@ -7,6 +7,6 @@ For the EE10 release, the following conventions have been adopted by the platfor
 ** A multi-release JAR is not required to produce a modularized JAR if that is the only change being made
 
 == Testing Requirements ==
-TBD. Currently the general opinion is that TCK/signature tests do not need to be updated since there is no requirements for JPMS support in runtime containers.
+TBD. Currently the general opinion is that TCK/signature tests do not need to be updated since there are no requirements for JPMS support in runtime containers.
 
 There may be a basic automated validation step in the Specification Committee ratification checklist for Specification Project produced API jars.
