@@ -8,3 +8,6 @@ Welcome to the jakartaee-platform wiki!
 == Patform Meeting Minutes ==
 * [https://docs.google.com/document/d/1EJ2ilaPhMnQqa3aw6AmwjRbBPGL3_np4uuwklgfqPZI/edit Raw Minutes and Agenda Doc]
 * [https://eclipse-ee4j.github.io/jakartaee-platform/minutes/minutes.html Published Minutes]
+
+== Conventions ==
+* [[Modularized Jars]]
