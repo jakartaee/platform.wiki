@@ -4,7 +4,7 @@ For the EE10 release, the following conventions have been adopted by the platfor
 ** If your spec is not updating the API and producing a service release that needs to support Java SE 8, run two passes of the compiler-plugin to produce the SE 8 based content, followed by a pass to produce the SE 9 based module-info.class. Examples of producing such a jar with two compilation passes can be found in the JAF maven-compiler-plugin configuration at https://github.com/eclipse-ee4j/jaf/blob/master/api/pom.xml
 ** Specs that have used this approach since EE8 are: Activation, XML Binding, XML web services, SOAP attachment, JSONP, mail, persistence, JSONB
 * In case a spec wants/needs to support previous versions of Java, and needs integration with Java SE APIs from later releases, a multi-release JAR may be required for that spec. JAXB has done this since EE 9/9.1
-** A multi-release JAR is not required to produce a modularized JAR if that is the only change being made
+** A multi-release JAR should be used to produce a modularized JAR if that is the only change being made
 
 == Testing Requirements ==
 TBD. Currently the general opinion is that TCK/signature tests do not need to be updated since there are no requirements for JPMS support in runtime containers.
