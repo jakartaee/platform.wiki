@@ -4,3 +4,6 @@ Welcome to the jakartaee-platform wiki!
 * [[JakartaEE10]]
 * [[JakartaEE9]]
 * [[JakartaEE8]]
+
+== Patform Meeting Minutes ==
+https://eclipse-ee4j.github.io/jakartaee-platform/minutes/minutes.html
