@@ -7,6 +7,7 @@ For the EE10 release, the following conventions have been adopted by the platfor
 ** A multi-release JAR should be used to produce a modularized JAR if that is the only change being made
 
 == Testing Requirements ==
-TBD. Currently the general opinion is that TCK/signature tests do not need to be updated since there are no requirements for JPMS support in runtime containers.
+For specification projects, it is up to the project to add any unit tests they want. There cannot be TCK/signature level tests as there is no requirement for Jakarta EE run-times to support JPMS. The specification committee will define the requirements for valiation of the module-info.class as part of the API jar validation when the final specification is ratified.
 
-There may be a basic automated validation step in the Specification Committee ratification checklist for Specification Project produced API jars.
+For implementation/vendor provided API jars, there are NO requirements. An implmentation does not need to provide a module-info, and they may provide an alternate module-info. It will not be validated as part of compatibility testing.
+
