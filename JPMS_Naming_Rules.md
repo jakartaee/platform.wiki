@@ -10,5 +10,5 @@ For example:
 | -------------------- | -------------------- |
 | Jakarta Activiation  | jakarta.activation   |
 | Jakarta Bean Validation | jakarta.validation |
-| Jakarta Dependency Injection | jakarta.injection |
+| Jakarta Dependency Injection | jakarta.inject |
 | Jakarta Servlet      | jakarta.servlet      |
