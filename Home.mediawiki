@@ -11,3 +11,4 @@ Welcome to the jakartaee-platform wiki!
 
 == Conventions ==
 * [[Modularized Jars]]
+* [https://wiki.eclipse.org/JakartaEE_Maven_Versioning_Rules Naming/Versioning Rules]
