@@ -1,7 +1,5 @@
 # The JPMS Naming Conventions
 
-TBD
-
 Spec module name is jakarta.&lt;spec-module-name&gt; where spec-module-name is the Module Name column from [Jakarta EE Project Names and Codes](https://github.com/jakartaee/specification-committee/blob/master/names.adoc)
 
 For example:
