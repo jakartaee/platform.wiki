@@ -17,4 +17,4 @@ Welcome to the jakartaee-platform wiki!
 * [https://wiki.eclipse.org/JakartaEE_Maven_Versioning_Rules Maven Naming/Versioning Rules]
 * [[JPMS_Naming_Rules]]
 * [[Milestones and Release Candidates]]
-* [[Package Naming]]
+* [[Package-Naming,-APIs,-TCKs]]
