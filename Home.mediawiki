@@ -12,6 +12,10 @@ Welcome to the jakartaee-platform wiki!
 == Continuous Integration Information ==
 [[Continuous Integration]]
 
+== TCKs ==
+* [[Package-Naming,-APIs,-TCKs]]
+* [[Guidelines_For_Standalone_TCKs]]]
+
 == Conventions ==
 * [[Modularized Jars]]
 * [https://wiki.eclipse.org/JakartaEE_Maven_Versioning_Rules Maven Naming/Versioning Rules]
