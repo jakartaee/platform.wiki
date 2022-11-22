@@ -15,6 +15,7 @@ Welcome to the jakartaee-platform wiki!
 == TCKs ==
 * [[Package-Naming,-APIs,-TCKs]]
 * [[Guidelines_For_Standalone_TCKs]]
+* [[Compatibility_Certification_Request_CCR_Review_Guidance]]
 
 == Conventions ==
 * [[Modularized Jars]]
