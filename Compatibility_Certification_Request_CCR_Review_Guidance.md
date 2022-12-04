@@ -1,12 +1,12 @@
 Instructions to review Compatibility Certification Requests (CCRs)
 (Note: this is Work in Progress)
 
-1. Find the list of open CCRs using [this link](https://github.com/eclipse-ee4j/jakartaee-platform/issues?q=is:issue+is:open+label:certification)
+1. Find the list of open CCRs by querying for issues with the label **certification**. [Query link](https://github.com/eclipse-ee4j/jakartaee-platform/issues?q=is:issue+is:open+label:certification)
 1. Review the contents of the CCR
-    1. Verify that all hyper-links resolve to expected pages.
+    1. Verify that all links resolve to expected pages.
     1. Verify the product version of the CCR matches the version on the vendor page.
     1. Verify the TCK zip download link points to the corresponding official TCK. The base URL must be https://download.eclipse.org/jakartaee/ [*].
-    1. Verify that the SHA-256 hash matches the sum that is provided for this TCK version on the component specification page
+    1. Verify that the SHA-256 hash matches the sum that is provided for this TCK version on the component specification page.
     1. Verify that the final two check-boxes are checked (the CCR cannot be accepted if these items are not checked).
     1. Verify that all required dependent TCKs are also referenced and their SHA hash codes are correct [**].
 1. Validate the TCK Results Summary web page
