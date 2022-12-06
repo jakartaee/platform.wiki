@@ -36,6 +36,7 @@ If you have any additional questions, send an e-mail to the [Jakarta EE Platform
 \*\* How do I know what additional TCKs are required for each Platform Specification?
 
 * For Core Profile, refer to the "Technology Compatibility Kit Reference Guide for Jakarta Core Profile". This document is included in the Core Profile TCK zip file. Find the section that contains text similar to `each Product must pass the following standalone TCKs` or the string `CORE_PROFILE-10`.
-* For Web Profile, refer to the Jakarta EE TCK Users Guide, EE-WP21 Compliance testing for Jakarta EE 10 Web Profile 
-* For Jakarta EE Platform, refer to the Jakarta EE TCK Users Guide, EE21 Compliance testing for Jakarta EE 10
+* For Web Profile and Jakarta EE Platform (aka "full profile"), refer to the "Jakarta EE Platform, Enterprise Edition N Test Compatibility Kit User’s Guide, Release N for Jakarta EE", where N is the release number, such as 10. This document is included in the Jakarta EE TCK zip file.
+  * For Web Profile, find the section that contains the string `EE-WP21`. 
+  * For Jakarta EE Platform (aka "full profile"), find the section that contains the string `EE21`.
 
