@@ -6,9 +6,11 @@ Instructions to review Compatibility Certification Requests (CCRs)
     1. Verify that all links resolve to expected pages.
     1. Verify the product version of the CCR matches the version on the vendor page.
     1. Verify the TCK zip download link points to the corresponding official TCK. The base URL must be https://download.eclipse.org/jakartaee/ [*].
-    1. Verify that the SHA-256 hash matches the sum that is provided for this TCK version on the component specification page.
+    1. TCKs and their SHA-256 hash verification
+       - Verify that the SHA-256 hash matches the sum that is provided for this TCK version on the component specification page.
+       - Verify that all required dependent TCKs are also referenced [**]
+       - Verify that all required dependent TCKs SHA hash codes are correct.
     1. Verify that the final two check-boxes are checked (the CCR cannot be accepted if these items are not checked).
-    1. Verify that all required dependent TCKs are also referenced and their SHA hash codes are correct [**].
 1. Validate the TCK Results Summary web page
     1. Verify the Public URL of TCK Results Summary is a valid link and does not require a login.
     1. The TCK Summary must be on a site that is associated with the product (i.e. it should not be a Specification page). The summary should be a page that is permanent (i.e. it should not be a volatile CI/CD build result page unless you can verify that the page has been saved in some way).
@@ -19,8 +21,10 @@ Instructions to review Compatibility Certification Requests (CCRs)
 1. If you have any comments or questions for the filer, make them in the Issue comments.
 1. Once everything checks out to your satisfaction, make an entry in the Issue comments, indicating the issue is ready for approval (e.g. LGTM, Recommend for approval).
 1. Assign the issue to one of the current project leads (you can find the leads for the Jakarta EE Platform project, [here](https://projects.eclipse.org/projects/ee4j.jakartaee-platform/who)).
-1. If the vendor is anxious, feel free to drop a note in e-mail to the [Platform Committer mailing list](mailto:jakartaee-platform-dev@eclipse.org), requesting action. Be sure to use a clear subject (e.g. Please Approve Certification Request #NNN)
-1. If no action is taken, after two weeks, the certification is deemed approved, by "Lazy Consensus."
+1. A vendor may drop a note in e-mail to the [Platform Committer mailing list](mailto:jakartaee-platform-dev@eclipse.org), requesting action. Be sure to use a clear subject (e.g. Please Approve Certification Request #NNN)
+1. How does a CCR become approved?
+  1. For CCRs against **Final** specifications, if no action is taken, after two weeks, the certification is deemed approved, by "Lazy Consensus."
+  1. For CCRs against **Proposed Final** specifications, if the reviewer has given the LGTM, a committer for the specification adds the **approved-pending-ballot** label.  After the specification release ballot concludes, remove the **approved-pending-ballot** label and add the **accepted** label. 
 
 More information can be found in [Jakarta EE TCK Process Guide](https://jakarta.ee/committees/specification/tckprocess), in the section "Filing a Certification Request"
 If you have any additional questions, send an e-mail to the [Jakarta EE Platform Dev team mailing list](mailto:jakartaee-platform-dev@eclipse.org).
@@ -31,7 +35,7 @@ If you have any additional questions, send an e-mail to the [Jakarta EE Platform
 
 \*\* How do I know what additional TCKs are required for each Platform Specification?
 
-* For Core Profile, refer to the Jakarta EE Core Profile TCK Users Guide, CORE_PROFILE-10, Additional TCK Requirements
+* For Core Profile, refer to the "Technology Compatibility Kit Reference Guide for Jakarta Core Profile". This document is included in the TCK zip file. Find the section that contains text similar to `each Product must pass the following standalone TCKs` or the string `CORE_PROFILE-10`.
 * For Web Profile, refer to the Jakarta EE TCK Users Guide, EE-WP21 Compliance testing for Jakarta EE 10 Web Profile 
 * For Jakarta EE Platform, refer to the Jakarta EE TCK Users Guide, EE21 Compliance testing for Jakarta EE 10
 
