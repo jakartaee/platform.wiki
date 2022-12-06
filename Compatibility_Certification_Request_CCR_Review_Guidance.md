@@ -23,8 +23,8 @@ Instructions to review Compatibility Certification Requests (CCRs)
 1. Assign the issue to one of the current project leads (you can find the leads for the Jakarta EE Platform project, [here](https://projects.eclipse.org/projects/ee4j.jakartaee-platform/who)).
 1. A vendor may drop a note in e-mail to the [Platform Committer mailing list](mailto:jakartaee-platform-dev@eclipse.org), requesting action. Be sure to use a clear subject (e.g. Please Approve Certification Request #NNN)
 1. How does a CCR become approved?
-  1. For CCRs against **Final** specifications, if no action is taken, after two weeks, the certification is deemed approved, by "Lazy Consensus."
-  1. For CCRs against **Proposed Final** specifications, if the reviewer has given the LGTM, a committer for the specification adds the **approved-pending-ballot** label.  After the specification release ballot concludes, remove the **approved-pending-ballot** label and add the **accepted** label. 
+   1. For CCRs against **Final** specifications, if no action is taken, after two weeks, the certification is deemed approved, by "Lazy Consensus."
+   1. For CCRs against **Proposed Final** specifications, if the reviewer has given the LGTM, a committer for the specification adds the **approved-pending-ballot** label.  After the specification release ballot concludes, remove the **approved-pending-ballot** label and add the **accepted** label. 
 
 More information can be found in [Jakarta EE TCK Process Guide](https://jakarta.ee/committees/specification/tckprocess), in the section "Filing a Certification Request"
 If you have any additional questions, send an e-mail to the [Jakarta EE Platform Dev team mailing list](mailto:jakartaee-platform-dev@eclipse.org).
