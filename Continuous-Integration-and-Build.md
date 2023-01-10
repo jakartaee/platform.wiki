@@ -9,7 +9,7 @@ Pointers and tips for the Eclipse CI Environment.
 ## Recommended Naming Conventions for Jenkins
 
 1. Release jobs for api, tck 
-   a. Ff they are separate using the following name
+   a. If they are separate using the following name
       * `1_SHORTNAME-api-build-and-staging` for staging api and spec
       * `1_SHORTNAME-tck-build-and-staging` for staging tck
       * `2_SHORTNAME-run-tck-against-staged-build`
