@@ -1,5 +1,6 @@
-== Overview
+## Overview
 
+1. Ensure all component specs have been built and staged as appropriate
 1. Build the API artifacts
 1. Build the specifications
 1. Create a PR for the specifications
