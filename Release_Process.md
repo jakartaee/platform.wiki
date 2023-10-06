@@ -1,12 +1,13 @@
-Overview
-	1.	Build the API artifacts
-	2.	Build the specifications
-	3.	Create a PR for the specifications
-	4.	Update the schema contents
-	5.	Have platform TCK team stage the TCK
-	6.	Specification committee ballots
-	7.	Release the API artifacts
-	8.	Have the specification committee promote the staged TCK
+== Overview
+
+1. Build the API artifacts
+1. Build the specifications
+1. Create a PR for the specifications
+1. Update the schema contents
+1. Have platform TCK team stage the TCK
+1. Specification committee ballots
+1. Release the API artifacts
+1. Have the specification committee promote the staged TCK
 
 API Repositories:
 https://github.com/jakartaee/jakartaee-api.git
