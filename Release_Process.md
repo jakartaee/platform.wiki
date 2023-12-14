@@ -6,7 +6,7 @@
    - The values of these properties are as expected for the release.
       - If this is a milestone release, each value ends with `-M<N>` where `N` is the milestone number.
       - If this is a final release, there is no value at the end.
-   - For each value, an valid artifact exists in Maven central where the V in the GAV for the artifact is that value.
+   - For each value, a valid artifact exists in Maven central where the V in the GAV for the artifact is that value.
       - It is possible some component specs may not host their milestone artifacts in maven central. In that case, they will have hosted in a staging repo.
    
 If these assumptions are not true, make the necessary changes to cause them to be true, then proceed.
