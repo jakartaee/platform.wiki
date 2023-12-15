@@ -25,7 +25,8 @@ If these assumptions are not true, make the necessary changes to cause them to b
 1. Select **Build With Parameters**
    1. Leave **PROJECT** at its default value.
    1. For **RELEASE_VERSION** enter the value from the `<version>` element of the top level POM above.
-   1. PENDING: For **NEXT_VERSION** enter.
+   1. For **NEXT_VERSION** enter the same value as **RELEASE_VERSION** but remove the `-M<N>` and append `-SNAPSHOT`.
+   1. For **JAVADOC_LICENSE** select **EFSL**.
    1. Uncheck the **DRY_RUN** checkbox, unless you really want to do a dry run.
    1. Select **Build**.
 1. Ensure the build completes successfully. Here is a screen grab of a successful build.
