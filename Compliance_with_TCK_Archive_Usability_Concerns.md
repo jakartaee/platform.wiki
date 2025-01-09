@@ -3,3 +3,5 @@ This is documentation for how the Jakarta Platform project is complying with the
 # 2025-01-09
 
 * This CI job [stage-tck-artifacts-manual](https://ci.eclipse.org/jakartaee-platform/job/stage-tck-artifacts-manual-job/) contains steps to unpack the ZIP and manually deploy all the enclosed JAR artifacts to maven central.
+
+[Back](https://github.com/jakartaee/platform/wiki#user-content-TCKs)
