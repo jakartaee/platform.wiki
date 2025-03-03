@@ -1,0 +1,11 @@
+== Project Links ==
+* [https://eclipse-ee4j.github.io/jakartaee-platform/jakartaee11/JakartaEE11 JakartaEE11 GitHub.io Page]
+* [https://github.com/eclipse-ee4j/jakartaee-platform/labels/EE11 EE11 Issues]
+* [https://jakarta.ee/specifications/platform/11/ EE11 Platform Specification Page]
+* [https://jakarta.ee/specifications/webprofile/11/ EE11 Web Profile Page]
+* [https://jakarta.ee/specifications/coreprofile/11/ EE11 Core Profile Page]
+* [https://github.com/jakartaee/specifications Specifications GitHub]
+** [https://github.com/jakartaee/specifications/pulls Open Specification PRs]
+* [https://github.com/eclipse-ee4j/jakartaee-api Platform API GitHub]
+* [https://jakarta.ee/xml/ns/jakartaee/ Published XML Schemas]
+* [https://github.com/orgs/jakartaee/projects/12 TCK Release Project]
