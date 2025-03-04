@@ -20,6 +20,32 @@ We might want to do a release of just the jakarta.jakartaee-bom artifact to pick
 * navigate to the https://ci.eclipse.org/jakartaee-platform/job/1_jakartaee-api-stage/
 * Enter the RELEASE_VERSION, here shown as 11.0.0-RC3
 * Check the STAGE_BOM checkbox
+* Select the appropriate JAVADOC_LICENSE drop down value, EPL for non-final release, EFSL for final releases.
 * Hit the Build button.
 
 ![image](https://github.com/user-attachments/assets/20c8f930-7a9f-4c7a-b5f2-d673d13d55d5)
+
+### Only release the jakarta.platform:jakarta.jakartaee-core-api
+
+We might want to do a release of just the jakarta.jakartaee-core-api artifact as the first platform specification artifacts in a new major release, or to pickup service release updates in the component specifications. To do that:
+* navigate to the https://ci.eclipse.org/jakartaee-platform/job/1_jakartaee-api-stage/
+* Enter the RELEASE_VERSION, here shown as 11.0.1
+* Check the STAGE_CORE_PROFILE checkbox
+* Select the appropriate JAVADOC_LICENSE drop down value, EPL for non-final release, EFSL for final releases.
+* Hit the Build button.
+![image](https://github.com/user-attachments/assets/5b76f152-3f2e-418f-bc32-59f7c5c2874f)
+
+### Release the jakarta.jakartaee-web-api and jakarta.jakartaee-api after a jakarta.jakartaee-core-api release
+
+Suppose the jakarta.jakartaee-core-api has already been released with version 11.0.1 because the Core Profile was released first in the current major update of the platform, and it has had one service release. If the jakarta.jakartaee-web-api for the Web Profile and jakarta.jakartaee-api for the Platform are now ready to be released, this can be done as follows:
+
+* navigate to the https://ci.eclipse.org/jakartaee-platform/job/1_jakartaee-api-stage/
+* Enter the RELEASE_VERSION, here shown as 11.0.0
+* Enter 11.0.1 for the jakartaee_core_api_version
+* Check the STAGE_WEB_PROFILE checkbox
+* Leave the jakartaee_web_api_version as ${RELEASE_VERSION}
+* Check the STAGE_PLATFORM checkbox
+* Select EFSL JAVADOC_LICENSE drop down value for a final releases.
+* Hit the Build button.
+
+![image](https://github.com/user-attachments/assets/bc2a68bb-d561-4e1c-9c65-0ea8d569af0c)
